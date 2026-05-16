@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+vendor/
+
+# Environment
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+
+# Build outputs
+dist/
+build/
+public/storage
+public/hot
+
+# Laravel specific
+storage/framework/cache/data/*
+storage/framework/sessions/*
+storage/framework/testing/*
+storage/framework/views/*.php
+storage/logs/*
+storage/*.key
+bootstrap/cache/*.php
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
+
+# Project specific
+backend/vendor/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+composer.phar
